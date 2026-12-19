@@ -1,29 +1,29 @@
 {
     "Source": "https://offsets.imtheo.lol",
-    "Roblox Version": "version-43c2aca1168645f1",
+    "Roblox Version": "version-c1f9d027352b4852",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "11:23 18/12/2026",
+    "Dumped At": "17:34 18/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
     "Offsets": {
         "TaskScheduler": {
-            "Pointer": 154786024,
+            "Pointer": 154786280,
             "JobStart": 200,
             "JobEnd": 208,
             "JobName": 24,
             "MaxFPS": 176
         },
         "VisualEngine": {
-            "Pointer": 149452664,
+            "Pointer": 149452920,
             "Dimensions": 2832,
             "ViewMatrix": 432,
             "RenderView": 3152,
             "FakeDataModel": 2800
         },
         "FakeDataModel": {
-            "Pointer": 155243088,
+            "Pointer": 155243344,
             "RealDataModel": 504
         },
         "RenderView": {
@@ -83,10 +83,10 @@
             "ToRenderView1": 480,
             "ToRenderView2": 8,
             "ToRenderView3": 40,
-            "PrimitiveCount": 429
+            "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 36296,
+            "HeartbeatTask": 13256,
             "HeartbeatFPS": 192
         },
         "RenderJob": {
@@ -212,7 +212,7 @@
             "ModelInstance": 720,
             "Team": 784,
             "TeamColor": 1004,
-            "LocaleId": 0,
+            "LocaleId": 1936,
             "AccountAge": 916,
             "MinZoomDistance": 932,
             "MaxZoomDistance": 928,
@@ -272,7 +272,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 66388
+            "Value": 152
         },
         "Tool": {
             "Tooltip": 1120,
@@ -307,7 +307,7 @@
             "Primitive": 376,
             "Transparency": 280,
             "Color3": 284,
-            "Shape": 448,
+            "Shape": 0,
             "Massless": 290,
             "CastShadow": 288,
             "Locked": 289,
@@ -319,7 +319,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 48541,
+            "Flags": 2504,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -365,7 +365,7 @@
             "ScreenGui_Enabled": 0,
             "Position": 680,
             "Size": 712,
-            "Visible": 2076,
+            "Visible": 1869,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -424,7 +424,7 @@
             "SkyboxLf": 368,
             "SkyboxRt": 416,
             "SkyboxUp": 464,
-            "SunAngularSize": 182,
+            "SunAngularSize": 548,
             "MoonAngularSize": 556,
             "SunTextureId": 512,
             "MoonTextureId": 176,
